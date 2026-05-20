@@ -1,0 +1,14 @@
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\bin\Debug\appApiNASA.exe.config
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\bin\Debug\appApiNASA.exe
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\bin\Debug\appApiNASA.pdb
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.csproj.AssemblyReference.cache
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.Form1.resources
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.Properties.Resources.resources
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.csproj.GenerateResource.cache
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.csproj.CoreCompileInputs.cache
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.csproj.Up2Date
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.exe
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.pdb
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\appApiNASA\appApiNASA\obj\Debug\appApiNASA.exe.config
